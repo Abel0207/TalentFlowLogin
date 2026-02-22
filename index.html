@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TalentFlow - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT (FORM) -->
+        <div class="form-box">
+            <div class="logo" style="width: 150px;"><img src="talent_logo.png" alt="" style="max-width: 100%;"></div>
+            <h2>Bem-Vindo(a) de Volta, Talent!</h2>
+            <p>Estamos felizes em revê-lo.</p>
+
+            <div class="tabs">
+                <button class="active" id="loginTab">Login</button>
+                <button id="registerTab">Registrar</button>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="youremail@yourdomain.com">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" placeholder="••••••••••" id="password">
+                <i class="fa-solid fa-eye toggle-password"></i>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="radio"> Lembrar de mim
+                </label>
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+
+            <button class="btn-primary">Entrar<i class="fa-solid fa-circle-right"></i> </button>
+
+            <div class="divider">
+                <hr>
+                <span>OR</span>
+                <hr>
+            </div>
+
+            <button class="btn-social btn-google">
+                <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google">
+                Google
+            </button>
+
+            <button class="btn-social btn-microsoft">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                    <rect x="0" y="0" width="11" height="11" fill="#F35325" />
+                    <rect x="13" y="0" width="11" height="11" fill="#81BC06" />
+                    <rect x="0" y="13" width="11" height="11" fill="#05A6F0" />
+                    <rect x="13" y="13" width="11" height="11" fill="#FFBA08" />
+                </svg>
+                Microsoft
+            </button>
+        </div>
+
+        <!-- RIGHT (IMAGE) -->
+        <div class="image-box">
+            <div class="top-links">
+                <a href="#">Termos e Condições</a>
+                <a href="#">Políticas de Privacidade</a>
+            </div>
+            <footer>© 2026 TalentFlow. Todos os direitos reservados</footer>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

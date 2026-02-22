@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* FORM SIDE */
+.form-box {
+    width: 40%;
+    background: #fff;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #1a4fff;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.tabs {
+    display: flex;
+    background: #ffffff;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    border: solid 1px #ccc;
+    padding: 5px;
+    ;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    border-radius: 25px;
+}
+
+.tabs .active {
+    background: #1a4fff;
+    color: #fff;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 20px 20px;
+    /* espaço para o ícone à direita */
+    border-radius: 25px;
+    border: 1px solid #ccc;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    /* ícone à direita do input */
+    transform: translateY(-50%);
+    color: #888;
+    cursor: pointer;
+}
+
+/* Apenas o olho precisa de cursor pointer, mas o envelope também ficará bonito */
+.input-group i.toggle-password {
+    /* já pega o cursor pointer */
+}
+
+.btn-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.btn-social img {
+    width: 20px;
+    height: 20px;
+}
+
+.btn-google {
+    border: 1px solid #ddd;
+}
+
+.btn-microsoft {
+    border: 1px solid #ddd;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.options a {
+    text-decoration: none;
+    color: #1a4fff;
+}
+
+.btn-primary {
+    background: #1a4fff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.btn-primary i {
+    margin-left: 5px;
+}
+
+.divider {
+    color: #aaa;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.divider hr {
+    flex: 1;
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.btn-google,
+.btn-microsoft {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.btn-google {
+    background: #000;
+    color: #fff;
+}
+
+.btn-microsoft {
+    background: #eee;
+}
+
+/* IMAGE SIDE */
+.image-box {
+    flex: 1;
+    background: url('bg.png') center no-repeat;
+    background-size: cover;
+    position: relative;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 40px;
+}
+
+.top-links {
+    display: flex;
+    flex-direction: row; /* mantém os itens na horizontal */
+    align-items: flex-start;
+    justify-content: space-between; /* coloca um item em cada extremidade */
+    
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    left: 30px; /* adiciona espaço à esquerda para o outro item */
+}
+
+.top-links a {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 14px;
+    text-decoration: none;
+     background-color: rgba(255, 255, 255, 0.1); /* fundo semi-transparente */
+    color: white;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+footer {
+    text-align: center;
+    width: 80%;
+    bottom: 10px;
+    font-size: 20px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* centraliza horizontalmente */
+    
+    background-color: rgba(255, 255, 255, 0.1); /* fundo semi-transparente */
+    color: white;
+    padding: 20px;
+    border-radius: 40px;
+    
+    backdrop-filter: blur(1px); /* efeito de desfoque/fusco */
+    -webkit-backdrop-filter: blur(1px); /* suporte para Safari */
+    
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* sombra leve para destaque */
+}
+/*footer {
+    position: absolute;
+    bottom: 20px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+*/
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .form-box,
+    .image-box {
+        width: 100%;
+    }
+
+    .image-box {
+        display: none;
+    }
+}
